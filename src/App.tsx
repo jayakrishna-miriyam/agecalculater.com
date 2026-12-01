@@ -15,6 +15,7 @@ import { homepageFaqs, pageMap, relatedResources, toolDirectory, type SectionCon
 import { getPageSchema } from './seo/schema';
 import { getSectionTable } from './content/presentation';
 import { PrivacySettings } from './components/privacy/PrivacySettings';
+import { SpecialistCalculator } from './components/calculators/SpecialistCalculator';
 
 const normalizePath = (path: string) => path.replace(/\/+$/, '') || '/';
 const linkClass = 'text-link';
@@ -66,7 +67,7 @@ const App: React.FC<{ initialPath?: string }> = ({ initialPath }) => {
     };
 
     const page = pageMap[pathname] ?? pageMap['/404'];
-    const agePages = ['/', '/leap-year-age-calculator', '/child-age-calculator', '/age-calculator-for-school-admission', '/age-calculator-for-passport-visa'];
+    const specialistModes = { '/leap-year-age-calculator': 'leap', '/child-age-calculator': 'child', '/age-calculator-for-school-admission': 'school', '/age-on-date-calculator': 'reference' } as const;
     const faqs = page.path === '/' ? homepageFaqs : page.faqs;
     const filteredFaqs = faqs?.filter(faq => (faq.question + ' ' + faq.answer).toLowerCase().includes(faqSearch.toLowerCase()));
 
@@ -81,10 +82,11 @@ const App: React.FC<{ initialPath?: string }> = ({ initialPath }) => {
 
                     <noscript><p className="info-notice">Enable JavaScript to use the interactive calculators. The explanations, worked examples, links, and FAQs work without JavaScript.</p></noscript>
                     {page.path === '/privacy-policy' && <PrivacySettings />}
-                    {agePages.includes(page.path) && <AgeCalculator showLearningTools={page.path === '/'} />}
+                    {page.path === '/' && <AgeCalculator showLearningTools />}
+                    {specialistModes[page.path as keyof typeof specialistModes] && <SpecialistCalculator mode={specialistModes[page.path as keyof typeof specialistModes]} />}
                     {['/age-difference-calculator', '/date-difference-calculator'].includes(page.path) && <DateDifferenceCalculator mode={page.path === '/age-difference-calculator' ? 'age' : 'date'} />}
                     {page.path === '/birthday-countdown-calculator' && <BirthdayCountdownCalculator />}
-                    {page.path === '/all-tools' && ['Calculators', 'Guides with an age calculator'].map(group => (
+                    {page.path === '/all-tools' && ['Calculators', 'Specialist calculators'].map(group => (
                         <ContentSection key={group} title={group}>
                             <div className="tool-grid">
                                 {toolDirectory.filter(tool => (tool.group ?? 'Calculators') === group).map(tool => (

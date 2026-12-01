@@ -28,17 +28,17 @@ async (page) => {
     await page.getByRole('heading', {name:'Totals at Your Target Date'}).waitFor();
     assert(await page.getByRole('heading', {name:'Live Age Now (local time)'}).count() === 0, 'no live counter for future birth');
     await selectMobileTool('Age Difference Calculator');
-    await page.getByLabel('Earlier Birth Date').fill('2024-01-31');
-    await page.getByLabel('Later Birth Date').fill('2024-03-01');
+    await page.getByLabel('Person 1 birth date').fill('2024-01-31');
+    await page.getByLabel('Person 2 birth date').fill('2024-03-01');
     await page.getByRole('button', {name:'Calculate Difference',exact:true}).click();
     assert(/0\s+Years\s+1\s+Months\s+1\s+Days/.test(await page.locator('main').innerText()), 'month end age gap');
-    await page.getByLabel('Earlier Birth Date').fill('2025-01-01');
+    await page.getByLabel('Person 1 birth date').fill('2025-01-01');
     await page.getByRole('button', {name:'Calculate Difference',exact:true}).click();
-    assert((await page.locator('main').innerText()).includes('start date must be before'), 'reversed dates');
+    assert((await page.locator('main').innerText()).includes('Person 2 is older.'), 'birth dates accepted in either order');
     await selectMobileTool('Date Difference Calculator');
-    assert(await page.getByLabel('Start Date').inputValue() === '', 'calculator inputs reset between tools');
-    await page.getByLabel('Start Date').fill('2026-03-07');
-    await page.getByLabel('End Date').fill('2026-03-09');
+    assert(await page.getByLabel('Start Date', {exact:true}).inputValue() === '', 'calculator inputs reset between tools');
+    await page.getByLabel('Start Date', {exact:true}).fill('2026-03-07');
+    await page.getByLabel('End Date', {exact:true}).fill('2026-03-09');
     await page.getByRole('button', {name:'Calculate Difference',exact:true}).click();
     assert(/2\s+Total Days/i.test(await page.locator('main').innerText()), 'DST browser total');
     await selectMobileTool('Birthday Countdown Calculator');
@@ -48,7 +48,7 @@ async (page) => {
     await page.getByLabel('Date of Birth', {exact:true}).fill('2999-01-01');
     assert((await page.getByRole('alert').innerText()).includes('on or before today'), 'future birthday rejected');
 
-    const routes = ['/', '/all-tools', '/age-difference-calculator', '/birthday-countdown-calculator', '/date-difference-calculator', '/how-to-calculate-age', '/leap-year-age-calculator', '/child-age-calculator', '/age-calculator-for-school-admission', '/age-calculator-for-passport-visa', '/about-us', '/contact-us', '/privacy-policy', '/terms-and-conditions', '/disclaimer', '/404.html'];
+    const routes = ['/', '/all-tools', '/age-difference-calculator', '/birthday-countdown-calculator', '/date-difference-calculator', '/how-to-calculate-age', '/leap-year-age-calculator', '/child-age-calculator', '/age-calculator-for-school-admission', '/age-on-date-calculator', '/about-us', '/contact-us', '/privacy-policy', '/terms-and-conditions', '/disclaimer', '/404.html'];
     for (const route of routes) {
         await page.goto('http://127.0.0.1:4174'+route);
         assert(await page.locator('h1').count() === 1, route+': heading');

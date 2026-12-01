@@ -14,6 +14,11 @@ const server = createServer((request, response) => {
     catch { response.writeHead(400); response.end('Bad request'); return; }
     if (!['GET', 'HEAD'].includes(request.method)) { response.writeHead(405, { Allow: 'GET, HEAD' }); response.end(); return; }
     const route = pathname.replace(/\/+$/, '') || '/';
+    if (route === '/age-calculator-for-passport-visa') {
+        response.writeHead(301, { Location: '/age-on-date-calculator' });
+        response.end();
+        return;
+    }
     let file = routes.has(route) ? resolve(root, '.' + route, 'index.html') : resolve(root, '.' + pathname);
     let status = 200;
     if (!file.startsWith(root + sep) || !existsSync(file) || !statSync(file).isFile() || route === '/404.html') {

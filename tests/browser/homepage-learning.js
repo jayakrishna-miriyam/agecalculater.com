@@ -48,9 +48,9 @@ async (page) => {
     await page.locator('#dob').fill('');
     assert(await page.locator('.age-result-guide').count()===0,'incomplete date hides result guide');
     await page.goto('http://127.0.0.1:4174/child-age-calculator');
-    await page.locator('#dob').fill('2024-02-29');
-    await page.locator('#targetDate').fill('2025-02-28');
-    await page.getByRole('button',{name:'Calculate Age',exact:true}).click();
+    await page.locator('#specialist-birth').fill('2024-02-29');
+    await page.locator('#specialist-target').fill('2025-02-28');
+    await page.getByRole('button',{name:'Calculate Child Age',exact:true}).click();
     assert(await page.locator('.age-result-guide').count()===0,'learning guide scoped to homepage');
     assert(errors.length===0,errors.join('; '));
     return {passed:true,checks:['example block removed','native and manual entry','stale-state reset','calendar steps','birthday progress','mobile widths','both themes','homepage scope'],errors};

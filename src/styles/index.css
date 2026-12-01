@@ -116,6 +116,26 @@ input[type='date']::-webkit-calendar-picker-indicator { opacity: .65; cursor: po
 .ui-button:disabled { opacity: .5; cursor: not-allowed; box-shadow: none; }
 .calculate-button { width: 100%; margin-top: 23px; min-height: 49px !important; font-size: 14px; }
 .calculate-button .ui-icon { margin-left: 8px; width: 18px; }
+.counting-choice { display: flex; align-items: flex-start; gap: 12px; margin-top: 22px; cursor: pointer; font-size: 14px; line-height: 1.6; }
+.counting-choice input { margin-top: 5px; width: 18px; height: 18px; accent-color: var(--accent); flex-shrink: 0; }
+.counting-choice .field-hint { display: block; }
+.comparison-verdict { font-size: 19px; font-weight: 650; text-align: center; margin-bottom: 14px; color: var(--accent); }
+.comparison-detail { font-size: 14px; line-height: 1.8; margin: 18px 0; }
+.counted-days { padding: 20px; margin-bottom: 24px; background: var(--accent-soft); border-radius: 14px; text-align: center; }
+.counted-days > strong { display: block; font-size: 42px; line-height: 1.2; color: var(--accent); }
+.counted-days > span { font-size: 16px; font-weight: 600; }
+.counted-days > p { font-size: 13px; line-height: 1.7; margin-top: 10px; }
+.specialist-results { display: grid; gap: 12px; margin-bottom: 24px; }
+.specialist-results > div { padding: 16px 20px; border-radius: 12px; background: var(--accent-soft); }
+.specialist-results dt { font-size: 12px; color: var(--muted); }
+.specialist-results dd { margin-top: 5px; font-size: 23px; line-height: 1.4; font-weight: 650; color: var(--accent); }
+.specialist-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.specialist-comparison > section { border: 1px solid var(--line); border-radius: 14px; padding: 18px; min-width: 0; }
+.specialist-comparison h3 { font-size: 15px; font-weight: 650; margin-bottom: 12px; }
+.specialist-comparison p { font-size: 13px; line-height: 1.8; margin-top: 8px; }
+.specialist-comparison .comparison-age { font-size: 22px; color: var(--accent); font-weight: 650; }
+.specialist-comparison .result-unit strong { font-size: 28px; }
+@media (max-width: 640px) { .specialist-comparison { grid-template-columns: minmax(0, 1fr); } }
 .form-note { display: flex; justify-content: center; align-items: center; gap: 6px; color: var(--muted); font-size: 11px; line-height: 1.6; margin-top: 12px; text-align: center; }
 .form-note .ui-icon { width: 13px; height: 13px; }
 .calculator-result { margin: 0 30px 24px; padding: 20px 0 0; border-top: 1px solid var(--line); }

@@ -18,6 +18,11 @@ export default defineConfig(({ mode, isSsrBuild }) => {
       },
       configureServer(server) {
         server.middlewares.use((request, response, next) => {
+          if (request.url?.split('?')[0].replace(/\/+$/, '') === '/age-calculator-for-passport-visa') {
+            response.writeHead(301, { Location: '/age-on-date-calculator' });
+            response.end();
+            return;
+          }
           if (request.url?.split('?')[0] !== '/ads.txt') return next();
           if (!['GET', 'HEAD'].includes(request.method ?? '')) {
             response.writeHead(405, { Allow: 'GET, HEAD' });

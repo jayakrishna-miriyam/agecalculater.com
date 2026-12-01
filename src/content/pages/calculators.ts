@@ -158,13 +158,14 @@ export const calculatorPages: PageMeta[] = [
         "intro": "Compare two birth dates to see the exact age gap in calendar years, months, and days.",
         "type": "website",
         "includeInSitemap": true,
-        "updated": "2026-11-20",
+        "updated": "2026-12-01",
         "sections": [
             {
                 "title": "How to compare two birth dates",
                 "paragraphs": [
-                    "An age gap is the interval between two birth dates. Put the older person's birth date in Earlier Birth Date and the younger person's in Later Birth Date, then select Calculate Difference. If you reverse the order, the tool asks you to correct it.",
-                    "The result gives complete calendar years, remaining months, and days, followed by total units. No names or current ages are needed. Both people continue aging, but the interval between their birth dates stays fixed."
+                    "An age gap is the interval between two birth dates. Enter Person 1 and Person 2 birth dates in either order, then select Calculate Difference. The result identifies which person is older and measures the gap from the earlier birth to the later one.",
+                    "The result gives complete calendar years, remaining months, and days, followed by total units. No names or current ages are needed. Both people continue aging, but the interval between their birth dates stays fixed.",
+                    "Swapping the two inputs changes the Person 1 or Person 2 label, but not the gap. If both dates match, the tool says they have the same birth date. It cannot distinguish birth times on that date."
                 ]
             },
             {
@@ -272,7 +273,7 @@ export const calculatorPages: PageMeta[] = [
         "faqs": [
             {
                 "question": "Which person is older?",
-                "answer": "The person with the earlier birth date is older. Enter that date first. The calculator reports the positive gap rather than labeling named people."
+                "answer": "The person with the earlier birth date is older. Enter the dates in either order; the result labels Person 1 or Person 2 as older. Matching dates produce a zero gap."
             },
             {
                 "question": "Do leap years change the gap?",
@@ -413,7 +414,7 @@ export const calculatorPages: PageMeta[] = [
         "intro": "Measure the span between any two calendar dates for projects, timelines, applications, and personal planning.",
         "type": "website",
         "includeInSitemap": true,
-        "updated": "2026-11-20",
+        "updated": "2026-12-01",
         "sections": [
             {
                 "title": "How to measure the interval between dates",
@@ -475,7 +476,7 @@ export const calculatorPages: PageMeta[] = [
                 "title": "Elapsed dates versus inclusive day counts",
                 "paragraphs": [
                     "The calculator measures the number of calendar boundaries crossed. September 25 to September 26 is 1 day. September 25 to September 25 is 0 days.",
-                    "If your task counts both the starting and ending dates as included days, add one to Total Days. A trip covering September 25, 26, and 27 includes 3 dates, while the interval from September 25 to September 27 is 2 days. Choose the convention that matches your task before using the number."
+                    "If your task counts both the starting and ending dates, select Include both start and end dates. The highlighted result then counts the elapsed days plus one. A trip covering September 25, 26, and 27 includes 3 dates, while the interval from September 25 to September 27 is 2 days. Choose the convention that matches your task before using the number."
                 ],
                 "table": {
                     "caption": "Choose the count that matches the question",
@@ -486,7 +487,7 @@ export const calculatorPages: PageMeta[] = [
                     ],
                     "rows": [
                         [
-                            "Elapsed calendar days (calculator output)",
+                            "Elapsed calendar days (default)",
                             "2 days",
                             "0 days"
                         ],
@@ -497,8 +498,8 @@ export const calculatorPages: PageMeta[] = [
                         ],
                         [
                             "How to obtain the inclusive count",
-                            "Add 1 to Total Days",
-                            "Add 1 to Total Days"
+                            "Select Include both start and end dates",
+                            "Select Include both start and end dates"
                         ]
                     ]
                 }
@@ -514,7 +515,7 @@ export const calculatorPages: PageMeta[] = [
                 "title": "Use the right units for a project or personal timeline",
                 "paragraphs": [
                     "For a project that starts on Monday and reaches a milestone the next Monday, seven calendar days have elapsed. This remains true when the interval contains a weekend. If you mean days when a particular office is open, you need its working-week and holiday rules; subtracting two days per week is not enough for every interval.",
-                    "For an overnight stay from 25 to 27 September, the two date boundaries correspond to two nights when each night is included once. For a festival held on all three dates, the inclusive count is three event days. The calculator supplies the elapsed interval; the purpose determines whether an extra endpoint date is relevant."
+                    "For an overnight stay from 25 to 27 September, the two date boundaries correspond to two nights when each night is included once. For a festival held on all three dates, the inclusive count is three event days. Leave the checkbox off for nights or elapsed days; switch it on for included event dates. The calendar breakdown and total-unit tiles always describe the elapsed interval, so the extra included date does not add 24 hours to the duration."
                 ]
             },
             {
@@ -538,7 +539,7 @@ export const calculatorPages: PageMeta[] = [
         "faqs": [
             {
                 "question": "Are both start and end dates included?",
-                "answer": "The start is excluded when measuring elapsed days. If your task includes both endpoint dates, add one to Total Days."
+                "answer": "By default the highlighted result measures elapsed calendar days. Select Include both start and end dates to count both endpoints instead. A same-date interval then counts 1 included date instead of 0 elapsed days. The calendar interval and total-unit tiles remain elapsed values."
             },
             {
                 "question": "Are weekends and holidays excluded?",

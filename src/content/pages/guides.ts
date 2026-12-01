@@ -179,11 +179,11 @@ export const guidePages: PageMeta[] = [
     },
     {
         "path": "/leap-year-age-calculator",
-        "title": "Leap Year Age Calculator Guide - February 29 Birthdays Explained",
-        "description": "Understand how leap years affect age calculations, especially for February 29 birthdays, with examples and practical notes.",
+        "title": "Leap Day Age Calculator - Compare February 28 and March 1",
+        "description": "Compare completed age and the next anniversary for a February 29 birth under February 28 and March 1 conventions, with worked calendar examples.",
         "heading": "Leap Year Age Calculator",
-        "intro": "Leap years add edge cases that matter for exact calendar math, especially when someone is born on February 29.",
-        "type": "article",
+        "intro": "For a February 29 birth, compare two anniversary conventions on the same reference date and see how many actual leap-day anniversaries have passed.",
+        "type": "website",
         "includeInSitemap": true,
         "sections": [
             {
@@ -194,19 +194,19 @@ export const guidePages: PageMeta[] = [
                 ]
             },
             {
-                "title": "How to use this guide",
+                "title": "How to compare the two conventions",
                 "bullets": [
-                    "Use your exact birth date, including February 29 when applicable.",
-                    "Compare the result for both leap and non-leap target years if you are checking a special case.",
-                    "Read the explanation before relying on the result for official paperwork.",
-                    "Confirm any legal interpretation with the institution making the decision."
+                    "Enter the real February 29 birth date and the date you want to check.",
+                    "Select Compare Leap-day Conventions to see completed years under both rules side by side.",
+                    "Compare this year’s anniversary and the next anniversary on or after your reference date.",
+                    "Keep the convention with your result. Confirm any institutional rule with the organization making the decision."
                 ]
             },
             {
                 "title": "Calendar age and celebration date are separate choices",
                 "paragraphs": [
                     "A person born on 29 February still completes years of age between leap days. Counting only the times 29 February has appeared would count matching calendar dates, not the person's age.",
-                    "This site uses 28 February as the anniversary when 29 February is missing. A family may choose a different celebration date. If a form or institution specifies an anniversary rule, follow that wording for that task; this page does not establish an official rule."
+                    "For a birth on 29 February 2024 and a reference date of 28 February 2025, the February 28 convention shows 1 completed year; the March 1 convention shows 0 completed years and its anniversary is one day away. On 1 March both show 1. In a leap year both use February 29. A family’s party date is a separate choice."
                 ],
                 "bullets": [
                     "Keep the real birth date as 29 February in the calculator.",
@@ -217,7 +217,7 @@ export const guidePages: PageMeta[] = [
             {
                 "title": "The exact convention used on this site",
                 "paragraphs": [
-                    "This calculator moves a missing anniversary to the last available day of the month. February 29 therefore becomes February 28 in non-leap years. The birthday countdown follows the same convention. This is a calculation choice, not a claim about the rule in any particular jurisdiction.",
+                    "The main age calculator and birthday countdown move a missing anniversary to the last available day of the month: February 29 becomes February 28 in non-leap years. The comparison tool above additionally shows the March 1 alternative. The worked table below uses the main calculator’s February 28 convention; neither column in the comparison establishes a legal rule.",
                     "For a birth date of February 29, 2024: February 27, 2025 gives 0 years, 11 months, 29 days; February 28 gives 1 year; March 1 gives 1 year and 1 day. In 2028 the full fourth anniversary is February 29."
                 ],
                 "examples": [
@@ -290,7 +290,7 @@ export const guidePages: PageMeta[] = [
             {
                 "title": "Why two correct-looking calendars can disagree by a day",
                 "paragraphs": [
-                    "Check the convention first. A system that waits until 1 March for a non-leap anniversary will not cross its whole-year boundary on the same day as this site. Changing between those conventions affects the years/months/days description near the boundary; it does not change the number of calendar days between two fixed inputs.",
+                    "Check the convention first. A system that waits until 1 March for a non-leap anniversary will not cross its whole-year boundary on the same day as our main age calculator. The comparison above makes that difference visible. Changing the convention affects the calendar-age description near the boundary; it does not change the number of calendar days between two fixed inputs.",
                     "When comparing results, note the original birth date, target date, and anniversary rule. Use total days as a separate check of the date interval, then compare the calendar breakdown under the same convention."
                 ],
                 "links": [
@@ -303,33 +303,47 @@ export const guidePages: PageMeta[] = [
                         "label": "Check the elapsed calendar days"
                     }
                 ]
+            },
+            {
+                "title": "Reading the leap-day anniversary count",
+                "paragraphs": [
+                    "The count includes only February 29 dates after the birth date and on or before the reference date. Someone born on 29 February 2020 has had one such anniversary by 28 February 2028, and two on 29 February 2028. Their completed age is still measured in years, not in appearances of February 29.",
+                    "On an anniversary the next-anniversary display says that the selected date is the anniversary. Otherwise it gives a date and a calendar-day count from your reference date. This is a date comparison, not a countdown from your device’s current time."
+                ]
             }
         ],
-        "updated": "2026-11-20",
+        "updated": "2026-12-01",
         "faqs": [
             {
                 "question": "Does someone born on February 29 age once every four years?",
-                "answer": "No. Matching February 29 dates occur less often, but completed years still pass. This tool uses February 28 in years without February 29."
+                "answer": "No. Matching February 29 dates occur less often, but completed years still pass. This tool compares February 28 and March 1 anniversaries in non-leap years; both use February 29 in leap years."
             },
             {
                 "question": "Should I enter February 28 for a leap-day birth?",
-                "answer": "No. Enter the actual birth date in its original leap year. The calculator applies the stated anniversary convention when evaluating the target date."
+                "answer": "No. Enter the actual birth date in its original leap year. The calculator evaluates the same date pair under both anniversary conventions."
             },
             {
                 "question": "Does this page tell me a legal birthday rule?",
-                "answer": "No. It explains this calculator's convention. Check the applicable institution's instructions when a decision depends on a particular anniversary rule."
+                "answer": "No. It compares two calendar conventions. Check the applicable institution's instructions when a decision depends on a particular anniversary rule."
             }
         ]
     },
     {
         "path": "/child-age-calculator",
-        "title": "Child Age Calculator - Calculate Baby and Toddler Age",
-        "description": "Calculate baby and toddler age in years, months, and days and learn when month-by-month age tracking is most useful.",
+        "title": "Child Age Calculator - Calendar Months, Weeks and Remaining Days",
+        "description": "Calculate chronological child age in calendar months and days, seven-day weeks and days, and total days at a chosen observation date.",
         "heading": "Child Age Calculator",
-        "intro": "Child age is often tracked more closely than adult age, especially during the first two years when months and weeks matter for records and milestones.",
-        "type": "article",
+        "intro": "See a child’s chronological age in months and days alongside weeks and days. Both measurements use the same birth and observation dates, without treating a month as four weeks.",
+        "type": "website",
         "includeInSitemap": true,
         "sections": [
+            {
+                "title": "Read the three age measurements",
+                "paragraphs": [
+                    "Enter the birth date and the observation date, then select Calculate Child Age. The first result keeps completed calendar months and remaining days together. The second divides elapsed days into complete seven-day weeks plus a remainder. The third gives total elapsed calendar days.",
+                    "For 10 April 2025 to 25 June 2026, the result is 14 months and 15 days, or 63 weeks and 0 days: 441 elapsed days. These are different ways of describing the same date pair. Copy the reference date with whichever unit your record requests."
+                ]
+            },
             {
                 "title": "Why child age is often expressed in months",
                 "paragraphs": [
@@ -404,8 +418,8 @@ export const guidePages: PageMeta[] = [
             {
                 "title": "Convert the displayed result into a clear age note",
                 "paragraphs": [
-                    "To express the result entirely in completed months, multiply completed years by 12 and add the remaining months. Keep the remaining days separately. The example of 1 year, 2 months, and 15 days becomes 14 months and 15 days. The Total Months box shows 14, because it counts completed months only.",
-                    "For weeks, divide Total Days by seven, take the whole number, and keep the remainder as days. A 30-day interval is 4 weeks and 2 days. Do not multiply completed months by four: that would turn a 31-day month into only 28 days."
+                    "To express the result entirely in completed months, multiply completed years by 12 and add the remaining months. Keep the remaining days separately. The example of 1 year, 2 months, and 15 days becomes 14 months and 15 days. The Calendar months and days result shows both 14 months and the remaining 15 days.",
+                    "For weeks, divide total elapsed calendar days by seven, take the whole number, and keep the remainder as days. A 30-day interval is 4 weeks and 2 days. Do not multiply completed months by four: that would turn a 31-day month into only 28 days."
                 ],
                 "table": {
                     "caption": "Two useful descriptions of the same child-age record",
@@ -447,15 +461,15 @@ export const guidePages: PageMeta[] = [
                 ]
             }
         ],
-        "updated": "2026-11-20",
+        "updated": "2026-12-01",
         "faqs": [
             {
                 "question": "Is 12 weeks the same as 3 months?",
                 "answer": "No. Twelve weeks is 84 days. Three calendar months depend on the start date and month lengths. Use the requested unit and retain any remaining days."
             },
             {
-                "question": "Does Total Months include a partial month?",
-                "answer": "No. It counts complete calendar months. Use the years/months/days result to retain the additional days."
+                "question": "Do the month and week counts include a partial unit?",
+                "answer": "The tool shows complete months or weeks and keeps leftover days separately. It does not round a partial month or week up."
             },
             {
                 "question": "Can this calculate corrected or developmental age?",
@@ -465,11 +479,11 @@ export const guidePages: PageMeta[] = [
     },
     {
         "path": "/age-calculator-for-school-admission",
-        "title": "Age on a School Cut-Off Date - Admission Planning Guide",
-        "description": "Calculate a child's age on a school cut-off date, compare before/on/after birthday examples, and prepare a clear record of the dates to confirm with the school.",
-        "heading": "Age Calculator For School Admission",
-        "intro": "School admission often depends on a cut-off date, so families need more than a simple birthday-to-today calculation.",
-        "type": "article",
+        "title": "School Age Cut-off Calculator - Check Your Minimum-age Condition",
+        "description": "Enter a school cut-off date and minimum completed age to check that specific condition, see the birthday boundary, and prepare a record for the school.",
+        "heading": "School Age Cut-off Calculator",
+        "intro": "Check whether a child has reached a minimum completed age on a cut-off date you supply. The result explains the birthday boundary; it does not decide school admission.",
+        "type": "website",
         "includeInSitemap": true,
         "sections": [
             {
@@ -482,10 +496,10 @@ export const guidePages: PageMeta[] = [
             {
                 "title": "How to use this tool for admissions",
                 "bullets": [
-                    "Find the official school cut-off date first.",
-                    "Enter the child’s date of birth and set the target date to the school’s rule date.",
-                    "Review the exact age shown on that date, not just the age today.",
-                    "Keep the result with your planning notes, but rely on the school’s published policy for the final decision."
+                    "Find the current official age condition for the school and intake you are considering.",
+                    "Enter the child’s birth date, the age cut-off date, and the minimum completed years stated in that condition. The initial value of 5 is only an example.",
+                    "The tool checks “at least this age on the cut-off date,” including the cut-off itself. It shows the age and how many days the threshold birthday falls before or after it.",
+                    "A strict “before” rule, maximum age, age range, exception, or special leap-day rule needs a separate check. Use the source wording and ask the school if it is unclear."
                 ]
             },
             {
@@ -501,7 +515,7 @@ export const guidePages: PageMeta[] = [
                 "title": "An illustrative cut-off example",
                 "paragraphs": [
                     "Suppose a hypothetical school requires a child to be 5 on or before September 1, 2026. A birth date of September 1, 2021 gives exactly 5 years on that date. A birth date of September 2, 2021 gives 4 years, 11 months, 30 days. That one-day difference can matter when the stated condition requires a completed fifth birthday.",
-                    "This is an example of reading a condition, not a current admission rule for any school or location. The calculator returns age only. It does not check waivers, residence, grade placement, application dates, or required evidence."
+                    "Enter a minimum of 5 and the cut-off of 1 September 2026. A 1 September 2021 birth meets that entered condition exactly; a 2 September birth does not and the fifth anniversary is one day after the cut-off. This example is not a current admission rule for any school. The calculator does not check waivers, residence, grade placement, application dates, or required evidence."
                 ],
                 "examples": [
                     {
@@ -596,7 +610,7 @@ export const guidePages: PageMeta[] = [
                 ]
             }
         ],
-        "updated": "2026-11-20",
+        "updated": "2026-12-01",
         "faqs": [
             {
                 "question": "Should I choose today or the first day of school?",
@@ -608,46 +622,51 @@ export const guidePages: PageMeta[] = [
             },
             {
                 "question": "Will the calculator confirm admission eligibility?",
-                "answer": "No. It measures age on the entered date. Other conditions and the final decision remain with the school or relevant authority."
+                "answer": "No. It checks only the minimum-age condition and cut-off you enter. It does not verify the published policy, maximum ages, exceptions, residence, or other admission requirements."
             }
         ]
     },
     {
-        "path": "/age-calculator-for-passport-visa",
-        "title": "Age Calculator for Passport and Visa Forms - Practical Guide",
-        "description": "Use an age calculator to prepare passport and visa forms, verify target-date age, and avoid common date-entry mistakes.",
-        "heading": "Age Calculator For Passport And Visa",
-        "intro": "Prepare a clear age-on-date record for a form by checking the birth date, reference date, and requested date format. This guide does not determine passport or visa eligibility.",
-        "type": "article",
+        "path": "/age-on-date-calculator",
+        "title": "Age on Two Dates Calculator - Compare Reference-date Ages",
+        "description": "Compare one person’s age on two reference dates side by side. Check birthday boundaries, label event dates, and keep a reproducible age-on-date record.",
+        "heading": "Age on Two Dates Calculator",
+        "intro": "Keep one birth date fixed and compare age at two events. Each answer stays beside its reference date, making birthday changes between appointments or milestones easy to see.",
+        "type": "website",
         "includeInSitemap": true,
+        "updated": "2026-12-01",
         "sections": [
             {
-                "title": "Where age checks help on travel documents",
+                "title": "When two reference dates are useful",
                 "paragraphs": [
-                    "Applicants may need to confirm whether someone is under a certain age on the submission date, interview date, or travel date. Parents may also want to check a child’s age at planned departure when rules differ for infants, children, and adults.",
-                    "The main benefit of a calculator here is speed and error reduction. It helps you avoid mistakes caused by date format confusion or manual counting."
+                    "An age copied from today can be wrong by the time an event takes place. This calculator keeps both answers visible: for example, age when preparing a record and age at an appointment, or age at the start and end of a planned event.",
+                    "Use the homepage for one age calculation. Use this tool when you need the same person’s age on two dates. For two people’s birthdays use Age Difference; for the length of an event use Date Difference."
+                ],
+                "links": [
+                    {
+                        "href": "/",
+                        "label": "Calculate age on one date"
+                    },
+                    {
+                        "href": "/age-difference-calculator",
+                        "label": "Compare two people’s birth dates"
+                    }
                 ]
             },
             {
-                "title": "How to use this tool for forms",
+                "title": "How to compare ages at two events",
                 "bullets": [
-                    "Check whether the relevant office cares about age on the application date, interview date, or travel date.",
-                    "Enter the person’s date of birth and then choose that exact target date.",
-                    "Use the result to double-check age-sensitive form sections before submitting.",
-                    "Always compare the result against the official passport or visa instructions."
+                    "Enter the birth date once, using the date from the record you are checking.",
+                    "Enter the first and second reference dates. Both must be on or after birth; either reference date can be the earlier one.",
+                    "Select Compare Reference Dates. Read each years, months, and days result beside its own date.",
+                    "The explanation says whether completed years are the same or different. Keep both reference labels if you copy the result into a note."
                 ]
             },
             {
-                "title": "Important caution",
+                "title": "Worked example: a birthday between two dates",
                 "paragraphs": [
-                    "Immigration and passport rules are official requirements, not calculator rules. Always rely on the embassy, consulate, passport office, or government instructions for the final decision."
-                ]
-            },
-            {
-                "title": "Example: the target date changes the answer",
-                "paragraphs": [
-                    "For a birth date of December 10, 2008, the age on a hypothetical application date of December 9, 2026 is 17 years, 11 months, 29 days. On December 10 it is exactly 18. This example illustrates a birthday boundary only; it does not identify a passport or visa age requirement.",
-                    "If a form asks for age on a particular date, use that date even when the appointment, departure, and application dates differ. When it asks only for date of birth, copy the date from the relevant document rather than entering a calculated age."
+                    "Take a birth date of 10 December 2008. On 9 December 2026 the age is 17 years, 11 months, and 29 days. On 10 December it is exactly 18 years. Only one calendar day separates these reference dates, but the completed-year value changes.",
+                    "On 15 January 2027 the same person is 18 years, 1 month, and 5 days old. Comparing that date with 10 December shows the same completed-year value with a different remainder. These examples describe calendar boundaries, not an age requirement for a particular form."
                 ],
                 "examples": [
                     {
@@ -683,56 +702,83 @@ export const guidePages: PageMeta[] = [
                 ]
             },
             {
-                "title": "Avoid date-format and document mistakes",
+                "title": "Choose the date the question actually asks for",
                 "paragraphs": [
-                    "Check whether a form requests day/month/year, month/day/year, or year-month-day. A date such as 04/05/2010 can be read two ways. The calendar input follows your browser format. The manual input labels Day, Month, and Year separately, so 4 May 2010 is Day 04, Month 05, Year 2010.",
-                    "This tool does not determine visa eligibility, passport validity, permitted travel, or the definition of a minor. Find the official issuing authority's instructions for the particular application and date. No documents need to be uploaded to use this calculator."
-                ]
-            },
-            {
-                "title": "Compare reference dates without changing the birth record",
-                "paragraphs": [
-                    "A person may have a birthday between preparing a form and attending an appointment. Keep the birth date fixed and calculate each requested reference date separately. Label the outputs so an age on submission is not accidentally copied into a field asking for age on another date.",
-                    "For the example above, 9 December and 10 December 2026 give different completed-year values. This demonstrates why a one-day difference can matter in a form; it does not imply that the age of 18 is the applicable threshold for your document. Use the authority's instructions to decide what information is actually required."
+                    "Application, appointment, departure, and event dates can be different. If instructions request age on a named date, use that date. If they request only date of birth, copy the birth date rather than a calculated age. Do not infer a reference date from the day you happen to fill in the form.",
+                    "If a field asks for completed years, use the Years value without rounding the months up. The calculator cannot resolve ambiguous instructions or decide school, travel, or other eligibility. Ask the organization responsible for the form when the reference date or rule is unclear."
                 ],
+                "table": {
+                    "caption": "Keep the reference date attached to the answer",
+                    "headers": [
+                        "Example event",
+                        "Reference date",
+                        "Age for a 10 December 2008 birth"
+                    ],
+                    "rows": [
+                        [
+                            "Record prepared",
+                            "9 December 2026",
+                            "17 years, 11 months, 29 days"
+                        ],
+                        [
+                            "Birthday appointment",
+                            "10 December 2026",
+                            "18 years, 0 months, 0 days"
+                        ],
+                        [
+                            "Later follow-up",
+                            "15 January 2027",
+                            "18 years, 1 month, 5 days"
+                        ]
+                    ]
+                }
+            },
+            {
+                "title": "A reproducible note for your records",
                 "bullets": [
-                    "If the field asks for date of birth, copy the documented date rather than a calculated age.",
-                    "If the field asks for completed years on a named date, use that target and the Years value; do not round up the months.",
-                    "If the form uses an unfamiliar calendar or date order, resolve that format before entering it in this Gregorian calculator.",
-                    "If two source documents disagree, ask the issuing authority how to resolve the record; changing a calculator input does not correct a document."
+                    "Birth date: write the month name, for example 10 December 2008.",
+                    "First event: include its name, full date, and the result shown beside that date.",
+                    "Second event: record its date and age separately, even if completed years are unchanged.",
+                    "Method: Gregorian calendar; complete years, remaining months, then days; missing anniversary days clamp to month end."
+                ],
+                "paragraphs": [
+                    "Writing a month name avoids ambiguous numeric dates such as 04/05/2010. The input’s Day, Month, and Year fields are separate when you choose manual entry. The results use day-month-year display. No document upload is needed."
                 ]
             },
             {
-                "title": "Age calculation is different from document validity",
+                "title": "Limits of the comparison",
                 "paragraphs": [
-                    "A birth date and a reference date can answer an age question. They cannot establish whether a passport remains valid for a journey, whether a visa permits entry, or which application category applies. Those questions need the specific document, destination, and current official instructions.",
-                    "If you simply need the calendar interval between two dates printed on a document, use Date Difference and label the dates. Do not interpret that interval as permission to travel. This site does not request passport numbers, identity images, or uploads."
+                    "The two ages are computed independently from the same birth date. A change of one in completed years is not a claim that the event interval is exactly one year. To measure the interval between the reference dates themselves, use Date Difference.",
+                    "February 29 uses February 28 in a non-leap year, and missing month-end days use the last day of the destination month. This is a calendar convention, not a legal ruling. The tool does not interpret birth times, document validity, historical calendar changes, or non-Gregorian dates."
                 ],
                 "links": [
                     {
                         "href": "/date-difference-calculator",
-                        "label": "Measure a date interval separately"
+                        "label": "Measure the interval between your reference dates"
+                    },
+                    {
+                        "href": "/leap-year-age-calculator",
+                        "label": "Compare February 29 anniversary conventions"
                     },
                     {
                         "href": "/how-to-calculate-age",
-                        "label": "Verify a completed-years result manually"
+                        "label": "Verify the calendar calculation step by step"
                     }
                 ]
             }
         ],
-        "updated": "2026-11-20",
         "faqs": [
             {
-                "question": "Which date should I use for a passport or visa form?",
-                "answer": "Use the reference date specified in the instructions for that field. If no date is clear, ask the issuing authority rather than assuming it means departure or today."
+                "question": "Must the first reference date come before the second?",
+                "answer": "No. Each date is compared independently with the birth date. Both must be on or after birth."
             },
             {
-                "question": "Can I enter a passport expiry date as the target?",
-                "answer": "The tool can calculate age on that date, but it cannot determine passport validity or travel permission. A date-difference calculation answers a separate interval question."
+                "question": "Why can completed years change across a one-day interval?",
+                "answer": "A birthday anniversary is a boundary for completed years. The day before it and the anniversary itself can therefore show different year counts."
             },
             {
-                "question": "Do I need to upload any documents?",
-                "answer": "No. The calculator needs only dates. Do not send identity documents when requesting help with a calculation."
+                "question": "Can I use these results as an eligibility certificate?",
+                "answer": "No. The outputs describe calendar age on your selected dates. They do not verify a record or apply an organization’s complete rules."
             }
         ]
     }

@@ -35,11 +35,11 @@ export const relatedResources = [
     },
     {
         "href": "/age-calculator-for-school-admission",
-        "label": "School Admission Age Guide"
+        "label": "School Age Cut-off Calculator"
     },
     {
-        "href": "/age-calculator-for-passport-visa",
-        "label": "Passport and Visa Age Guide"
+        "href": "/age-on-date-calculator",
+        "label": "Age on Two Dates Calculator"
     }
 ];
 
@@ -58,11 +58,11 @@ export const toolDirectory: ToolDirectoryItem[] = [
     {
         "href": "/age-difference-calculator",
         "label": "Age Difference Calculator",
-        "summary": "Compare two birth dates and measure the exact age gap.",
+        "summary": "Enter birthdays in either order to identify who is older and measure the gap.",
         "highlights": [
-            "Calendar-based comparison",
-            "Useful for siblings or records",
-            "Shows total units too"
+            "Either input order",
+            "Older-person label",
+            "Calendar gap and total days"
         ],
         "group": "Calculators"
     },
@@ -80,56 +80,56 @@ export const toolDirectory: ToolDirectoryItem[] = [
     {
         "href": "/date-difference-calculator",
         "label": "Date Difference Calculator",
-        "summary": "Measure the span between any two dates for planning, records, or deadlines.",
+        "summary": "Count elapsed days or include both endpoint dates, with the counting method clearly labeled.",
         "highlights": [
-            "Years to seconds",
-            "Project and deadline friendly",
-            "Clear summary boxes"
+            "Inclusive-date option",
+            "Calendar interval",
+            "Complete weeks and remainder"
         ],
         "group": "Calculators"
     },
     {
         "href": "/leap-year-age-calculator",
         "label": "Leap Year Age Calculator",
-        "summary": "Understand leap-year handling and February 29 birthday edge cases.",
+        "summary": "Compare February 28 and March 1 anniversary conventions for a February 29 birth.",
         "highlights": [
-            "Explains leap-year logic",
-            "Helpful for special birthdays",
-            "Policy caution included"
+            "Two conventions side by side",
+            "Next anniversaries",
+            "Actual leap-day count"
         ],
-        "group": "Guides with an age calculator"
+        "group": "Specialist calculators"
     },
     {
         "href": "/child-age-calculator",
         "label": "Child Age Calculator",
-        "summary": "Track child age in a way that is useful for babies, toddlers, and admissions.",
+        "summary": "Read chronological age as calendar months and days or seven-day weeks and days.",
         "highlights": [
-            "Month-focused guidance",
-            "Caregiver friendly",
-            "Admission and clinic use cases"
+            "Months plus remaining days",
+            "Weeks plus remaining days",
+            "Observation-date records"
         ],
-        "group": "Guides with an age calculator"
+        "group": "Specialist calculators"
     },
     {
         "href": "/age-calculator-for-school-admission",
-        "label": "School Admission Age Tool",
-        "summary": "Plan around cut-off dates and understand how to check school age eligibility.",
+        "label": "School Age Cut-off Calculator",
+        "summary": "Check a minimum-age condition you supply and see the birthday’s distance from your cut-off.",
         "highlights": [
-            "Cut-off date workflow",
-            "Parent-friendly guidance",
-            "Checklist for verification"
+            "Custom minimum age",
+            "Cut-off boundary",
+            "No eligibility determination"
         ],
-        "group": "Guides with an age calculator"
+        "group": "Specialist calculators"
     },
     {
-        "href": "/age-calculator-for-passport-visa",
-        "label": "Passport and Visa Age Tool",
-        "summary": "Use age calculations to prepare travel and identity forms with fewer date mistakes.",
+        "href": "/age-on-date-calculator",
+        "label": "Age on Two Dates Calculator",
+        "summary": "Compare one person’s age at two events, with each result beside its reference date.",
         "highlights": [
-            "Submission-date planning",
-            "Minor traveler use cases",
-            "Official-rule reminder"
+            "One birth date",
+            "Two reference dates",
+            "Birthday-boundary comparison"
         ],
-        "group": "Guides with an age calculator"
+        "group": "Specialist calculators"
     }
 ];

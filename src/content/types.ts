@@ -36,5 +36,5 @@ export interface ToolDirectoryItem {
     label: string;
     summary: string;
     highlights: string[];
-    group?: 'Calculators' | 'Guides with an age calculator';
+    group?: 'Calculators' | 'Specialist calculators';
 }

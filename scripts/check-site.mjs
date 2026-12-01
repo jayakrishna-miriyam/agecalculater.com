@@ -8,6 +8,9 @@ const escape = value => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').rep
 const escapeAttribute = value => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const paths = new Set(pageDefinitions.map(page => page.path));
 const sitemap = readFileSync('dist/sitemap.xml', 'utf8');
+assert.ok(!existsSync('dist/age-calculator-for-passport-visa/index.html'), 'Consolidated guide must not remain a duplicate page');
+assert.ok(!sitemap.includes('/age-calculator-for-passport-visa'), 'Consolidated guide must not remain in the sitemap');
+assert.match(readFileSync('netlify.toml', 'utf8'), /from = "\/age-calculator-for-passport-visa"\s+to = "\/age-on-date-calculator"\s+status = 301/, 'Old guide must redirect permanently to its replacement');
 assert.equal(new Set(pageDefinitions.map(page => page.title)).size, pageDefinitions.length, 'Unique page titles');
 assert.equal(new Set(pageDefinitions.map(page => page.description)).size, pageDefinitions.length, 'Unique page descriptions');
 const sitemapLocations = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);

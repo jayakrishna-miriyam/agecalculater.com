@@ -105,6 +105,7 @@ The optional browser checks use Playwright CLI. With the preview running, open a
 ```sh
 npx --yes --package @playwright/cli playwright-cli -s=site-check open http://127.0.0.1:4174
 npx --yes --package @playwright/cli playwright-cli -s=site-check run-code --filename tests/browser/site-smoke.js
+npx --yes --package @playwright/cli playwright-cli -s=site-check run-code --filename tests/browser/specialist-tools.js
 npx --yes --package @playwright/cli playwright-cli -s=site-check run-code --filename tests/browser/calculator-interactions.js
 npx --yes --package @playwright/cli playwright-cli -s=site-check run-code --filename tests/browser/mobile-navigation.js
 npx --yes --package @playwright/cli playwright-cli -s=site-check run-code --filename tests/browser/date-entry.js

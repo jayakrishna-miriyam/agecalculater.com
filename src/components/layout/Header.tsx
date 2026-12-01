@@ -76,7 +76,7 @@ export const Header: React.FC<HeaderProps> = ({ theme, toggleTheme, pathname, on
                             <summary role="button">All Tools<Icon name="chevron" /></summary>
                             <div className="mobile-tools-list">
                                 <a className="mobile-nav-link" href="/all-tools" aria-current={pathname === '/all-tools' ? 'page' : undefined} onClick={event => follow(event, '/all-tools')}>View all tools<Icon name="arrow" /></a>
-                                {['Calculators', 'Guides with an age calculator'].map(group => <div key={group} className="mobile-tool-group">
+                                {['Calculators', 'Specialist calculators'].map(group => <div key={group} className="mobile-tool-group">
                                     <p>{group === 'Calculators' ? 'Calculators' : 'Specialized age guides'}</p>
                                     {toolDirectory.filter(tool => (tool.group ?? 'Calculators') === group).map(tool => <a key={tool.href} href={tool.href} aria-current={pathname === tool.href ? 'page' : undefined} onClick={event => follow(event, tool.href)}>
                                         <Icon name={tool.href.includes('birthday') ? 'clock' : 'calendar'} /><span>{tool.label}</span>

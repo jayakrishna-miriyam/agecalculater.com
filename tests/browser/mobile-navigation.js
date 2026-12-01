@@ -3,7 +3,7 @@ async (page) => {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     const origin = 'http://127.0.0.1:4174';
-    const routes = ['/', '/age-difference-calculator', '/birthday-countdown-calculator', '/date-difference-calculator', '/leap-year-age-calculator', '/child-age-calculator', '/age-calculator-for-school-admission', '/age-calculator-for-passport-visa'];
+    const routes = ['/', '/age-difference-calculator', '/birthday-countdown-calculator', '/date-difference-calculator', '/leap-year-age-calculator', '/child-age-calculator', '/age-calculator-for-school-admission', '/age-on-date-calculator'];
     const toggle = page.getByRole('button', {name:'Navigation menu',exact:true});
     const nav = page.getByRole('navigation', {name:'Mobile',exact:true});
     const openTools = async () => {
@@ -47,7 +47,7 @@ async (page) => {
         for (const width of [320, 390, 768, 1150]) {
             await page.setViewportSize({width,height:844});
             await openTools();
-            await nav.getByRole('link', {name:'Passport and Visa Age Tool',exact:true}).scrollIntoViewIfNeeded();
+            await nav.getByRole('link', {name:'Age on Two Dates Calculator',exact:true}).scrollIntoViewIfNeeded();
             assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), theme+' '+width+': no horizontal overflow');
             assert(await nav.evaluate(element => element.getBoundingClientRect().bottom <= innerHeight), theme+' '+width+': menu fits viewport');
             await toggle.click();

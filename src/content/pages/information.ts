@@ -14,7 +14,7 @@ export const informationPages: PageMeta[] = [
                 "title": "What you can do here",
                 "paragraphs": [
                     "Use the site to calculate age on a chosen date, compare two birth dates, count down to a birthday, or measure the interval between calendar dates. The tools run in your browser and do not require an account, payment, or document upload.",
-                    "The supporting guides explain particular tasks: checking a February 29 anniversary, expressing a child's age in months and weeks, understanding a school cut-off date, or preparing an age-on-date record for a form. They help you choose and interpret the inputs; they do not make decisions for an institution."
+                    "The specialist tools compare February 28 and March 1 conventions for leap-day births, show a child’s age in months and weeks, test a minimum-age condition you supply for a school cut-off, and compare one person’s age on two reference dates. Each has worked examples and explains its limits."
                 ],
                 "links": [
                     {
@@ -33,8 +33,8 @@ export const informationPages: PageMeta[] = [
             {
                 "title": "Our calendar method",
                 "paragraphs": [
-                    "The calculators apply Gregorian calendar rules to dates from the year 1000 through 3000. We count complete years, then complete months from the last completed yearly anniversary, then remaining calendar days. If an anniversary day is missing from its month, we use that month's last day. February 29 therefore uses February 28 in non-leap years.",
-                    "Total days measures the calendar interval. Hours, minutes, and seconds in the total-unit summary use 24 hours per calendar day. The birthday countdown instead measures time to the next local birthday midnight. It uses the device clock and can reflect daylight-saving changes.",
+                    "The calculators apply Gregorian calendar rules to dates from the year 1000 through 3000. We count complete years, then complete months from the last completed yearly anniversary, then remaining calendar days. If an anniversary day is missing from its month, we use that month's last day. February 29 therefore uses February 28 in non-leap years. The leap-day comparison additionally shows the March 1 alternative, labeled separately.",
+                    "Total days measures the calendar interval. Hours, minutes, and seconds in the total-unit summary use 24 hours per calendar day. The birthday countdown instead measures time to the next local birthday midnight. It uses the device clock and can reflect daylight-saving changes. Date Difference also offers a separate inclusive count of calendar dates; selecting it does not change the elapsed duration.",
                     "The tools do not convert historical or non-Gregorian calendars, verify birth records, or reconstruct a time of birth. Different anniversary or day-counting rules can produce a different calendar breakdown."
                 ],
                 "links": [
@@ -51,7 +51,7 @@ export const informationPages: PageMeta[] = [
             {
                 "title": "How we check and revise the content",
                 "paragraphs": [
-                    "We check the calculators and published examples for leap days, month ends, invalid dates, and timezone differences. The guides use fixed examples so you can follow the method and check the result yourself.",
+                    "Our automated checks compare the published worked-example values with the date calculation functions. Separate tests exercise month ends, leap days, invalid dates, same-day intervals, daylight-saving boundaries, inclusive counting, and minimum-age cut-offs. The examples remain visible so you can reproduce the calculation yourself.",
                     "The revision date shows when a page's content changed. Our checks do not certify results for official use.",
                     "If you find an error, send the page address, example inputs, the result you saw, and what you expected. For countdowns, include the timezone and approximate time. Invented dates that reproduce the problem are preferable to personal records."
                 ],
@@ -65,7 +65,7 @@ export const informationPages: PageMeta[] = [
             {
                 "title": "Publisher and contact",
                 "paragraphs": [
-                    "This website is published under the AgeCalculater.com name. The site contact address for questions, corrections, and privacy inquiries is support.agecalculater@gmail.com.",
+                    "AgeCalculater is the brand publishing this website at agecalculater.com. The site contact address for questions, corrections, and privacy inquiries is support.agecalculater@gmail.com.",
                     "AgeCalculater.com is an independent calendar-tool website. It does not represent schools, government agencies, or healthcare providers. References to external services do not imply their endorsement."
                 ],
                 "links": [
@@ -97,7 +97,7 @@ export const informationPages: PageMeta[] = [
                 ]
             }
         ],
-        "updated": "2026-11-21"
+        "updated": "2026-12-01"
     },
     {
         "path": "/contact-us",

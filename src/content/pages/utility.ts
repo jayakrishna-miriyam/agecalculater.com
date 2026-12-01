@@ -3,42 +3,81 @@ import type { PageMeta } from '../types.ts';
 export const directoryPage: PageMeta = {
     "path": "/all-tools",
     "title": "All Tools - AgeCalculater.com",
-    "description": "Browse all available tools on AgeCalculater.com, including age calculation, age difference, birthday countdown, date difference, child age, and leap-year guides.",
+    "description": "Find age, age difference, birthday countdown, inclusive date counting, child months and weeks, leap-day comparison, school cut-off, and two-date age tools.",
     "heading": "All Tools",
-    "intro": "Choose a calculator for your question, or use a focused guide to understand the dates and result.",
+    "intro": "Choose a calculator by the dates you have and the question you need to answer. Each tool explains its counting method and includes examples you can check.",
     "type": "website",
     "includeInSitemap": true,
-    "updated": "2026-11-20",
+    "updated": "2026-12-01",
     "sections": [
         {
             "title": "Choose a tool by the question you want to answer",
             "paragraphs": [
-                "For \"How old was I on this date?\", choose Age Calculator and enter the event date as the target. For \"How far apart were we born?\", use Age Difference with the earlier birth first. For \"How long until my birthday?\", choose Birthday Countdown, which uses your local clock.",
-                "Date Difference handles any pair of dates. It is the right place to compare milestones, understand elapsed versus inclusive days, or convert an interval to total calendar days. The child, leap-year, school, and travel pages pair the same age calculator with explanations for those specific tasks."
+                "For one age at one reference date, use Age Calculator. For a comparison between people, enter birthdays in either order in Age Difference. Birthday Countdown uses the device’s current time to show the next birthday.",
+                "Date Difference counts elapsed days or included dates. The specialist tools below answer different questions: calendar months versus weeks, alternative leap-day anniversaries, a stated minimum-age condition, or age at two events."
             ]
         },
         {
             "title": "What each result tells you",
             "table": {
                 "caption": "Match the tool to the dates you have",
-                "headers": ["Your question", "Inputs", "Result to read"],
+                "headers": [
+                    "Your question",
+                    "Inputs",
+                    "Result to read"
+                ],
                 "rows": [
-                    ["How old on a chosen date?", "Birth date and reference date", "Completed years, months, and days in Age Calculator"],
-                    ["How far apart were two people born?", "Earlier and later birth dates", "The fixed birth-date interval in Age Difference"],
-                    ["How long until the next birthday?", "Birth date; device clock supplies now", "Time remaining to local midnight in Birthday Countdown"],
-                    ["How many days between two events?", "Start and end dates", "Total calendar days in Date Difference"]
+                    [
+                        "How old on a chosen date?",
+                        "Birth date and reference date",
+                        "Completed years, months, days, and calculation steps"
+                    ],
+                    [
+                        "Who is older and by how much?",
+                        "Two birth dates in either order",
+                        "Person 1 or Person 2 and the fixed birth-date gap"
+                    ],
+                    [
+                        "How long until the next birthday?",
+                        "Birth date; device clock supplies now",
+                        "Time to local birthday midnight"
+                    ],
+                    [
+                        "How many days between events?",
+                        "Start, end, and optional inclusive counting",
+                        "Elapsed days or included calendar dates"
+                    ],
+                    [
+                        "How old in months or weeks?",
+                        "Birth date and observation date",
+                        "Calendar months plus days; seven-day weeks plus days"
+                    ],
+                    [
+                        "Does a leap-day convention change the age?",
+                        "February 29 birth and reference date",
+                        "February 28 and March 1 comparisons"
+                    ],
+                    [
+                        "Is the entered minimum age reached by a cut-off?",
+                        "Birth date, cut-off, minimum completed years",
+                        "Condition result and threshold birthday; not admission eligibility"
+                    ],
+                    [
+                        "Does age change between two events?",
+                        "One birth date and two reference dates",
+                        "Two labeled age results side by side"
+                    ]
                 ]
             },
             "paragraphs": [
-                "The supporting guides use the same age calculator with a different question in mind. The child-age guide explains completed months and weeks; the leap-year guide compares February 29 anniversaries; the school and travel-form guides help you choose the reference date. They do not check official eligibility or provide separate institutional rules.",
-                "If you want to understand the calculation before entering dates, start with the manual guide. It walks through reached anniversaries, leftover days, and common shortcuts that produce the wrong result."
+                "If you want to verify a result, the manual guide walks through reached anniversaries, leftover days, and shortcuts that can produce the wrong answer. No calculator here verifies a birth record or applies an institution’s complete eligibility rules."
             ]
         },
         {
             "title": "Before you calculate",
             "bullets": [
                 "Check that day and month have not been swapped by the date format on your device.",
-                "Choose a reference date for ages. Date Difference displays elapsed days; add one yourself only if your task includes both endpoint dates.",
+                "Choose the reference date your task requires. In Date Difference, use Include both start and end dates only when both endpoint dates should count.",
                 "Use Enter day, month & year instead to type a distant birth year directly. Keep month and day in their labeled fields.",
                 "Use calendar results for planning; verify official requirements with the organization that applies them."
             ],
@@ -64,9 +103,18 @@ export const notFoundPage: PageMeta = {
     "intro": "The link you followed does not match a live page on this site. Use the navigation below to return to the main tools and guides.",
     "type": "website",
     "noindex": true,
-    "sections": [{
-        "title": "Find the page you need",
-        "paragraphs": ["Check the address for a typing mistake, or choose All Tools to see the current calculators and guides. If a saved result link is incomplete, open the age calculator and enter the dates again."],
-        "links": [{"href": "/contact-us", "label": "Report a broken link with the page where you found it"}]
-    }]
+    "sections": [
+        {
+            "title": "Find the page you need",
+            "paragraphs": [
+                "Check the address for a typing mistake, or choose All Tools to see the current calculators and guides. If a saved result link is incomplete, open the age calculator and enter the dates again."
+            ],
+            "links": [
+                {
+                    "href": "/contact-us",
+                    "label": "Report a broken link with the page where you found it"
+                }
+            ]
+        }
+    ]
 };

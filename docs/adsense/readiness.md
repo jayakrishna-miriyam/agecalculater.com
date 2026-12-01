@@ -1,6 +1,26 @@
-# SEO and AdSense readiness — November 21, 2026
+# SEO and AdSense readiness — December 1, 2026
 
 The repository changes address the implementation issues in [the original issue notes](issues.md). They do not constitute an AdSense approval, a production deployment, a Search Console submission, or verification of indexing. Google decides site eligibility after reviewing the deployed site.
+
+## December 1, 2026: substantive tool and content improvements (local)
+
+The repeat review screenshot identifies **Low-value content**. It does not identify individual URLs or disclose Google's exact reasoning. The earlier technical checks and longer explanations were not enough to establish approval. This revision addresses the observable duplication in the specialist pages by adding distinct functions and matching, reproducible explanations. There is no word-count target or claim that these changes guarantee acceptance.
+
+Implemented locally:
+
+- **Child Age:** calendar months plus remaining days, seven-day weeks plus remaining days, and total days in one result. The explanation distinguishes chronological age from medical or developmental measures.
+- **Leap Year Age:** side-by-side February 28 and March 1 anniversary conventions for real February 29 births, completed years under each convention, next anniversary dates, and a separate count of February 29 anniversaries. The original worked table remains explicitly labeled as the main calculator's February 28 method.
+- **School Age Cut-off:** a user-entered minimum completed age and cut-off, an inclusive “at least this age on this date” check, the threshold birthday, and its distance from the cut-off. The page does not claim to know school policy or decide admission.
+- **Age on Two Dates:** a single birth date with two independently labeled reference-date results. This replaces the generic passport/visa guide. `/age-calculator-for-passport-visa` redirects permanently to `/age-on-date-calculator` in Netlify configuration, local development, and static preview. The old page is removed from internal navigation and the sitemap rather than left as a duplicate.
+- **Age Difference:** either birth-date order works, with an older-person label or a same-birth-date result.
+- **Date Difference:** optional inclusive endpoint counting, with elapsed interval totals kept separate and labeled. Worked instructions and FAQs now describe the actual control.
+- **Content and attribution:** updated specialist explanations, directory comparisons, FAQs, related links, titles, descriptions, and revision dates. About uses the owner-confirmed public brand **AgeCalculater** without inventing a personal author, professional credentials, or business registration. The homepage's calculation steps and birthday timeline remain intact.
+
+Validation covers production build/type checking, 18 unit tests including fixed published examples and new calculation boundaries, all 16 generated pages, sitemap and link checks, the old-route redirect, and a local HTTP audit. Browser checks cover the new tools, invalid and stale inputs, keyboard submission, responsive results at 320/768/1440 pixels in both themes, existing navigation, homepage learning sections, and content available without JavaScript. Browser artifacts and the HTTP report are ignored under `output/`.
+
+This is a local change, not a push, deployment, or new review request. After approving the local version, deploy it and rerun the HTTP audit against the real domain, including the permanent redirect. Google alone determines whether the resulting site provides sufficient original value. Continue maintaining actual user-facing usefulness and fixing reproducible issues; more generic pages, repeated prose, or a different color theme do not establish eligibility. Relevant guidance: [AdSense site readiness](https://support.google.com/adsense/answer/10015918?hl=en) and [Google's people-first content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
+
+The owner's later screenshots show active European and US privacy messages in AdSense, superseding the earlier account-status note below. This is not proof that the local application loads those messages: advertising, analytics, and CMP loaders remain disabled in this checkout. Their live integration and consent behavior require separate verification before activating ads/tracking. Brand confirmation also does not supply a legal entity, jurisdiction, or an email-retention policy; none has been invented here.
 
 ## November 21, 2026: Netlify build configuration fix
 
